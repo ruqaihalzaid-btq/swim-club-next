@@ -1,0 +1,4 @@
+.ticket { display: flex; gap: 12px; align-items: center; text-align: start; background: var(--sand-50); border-radius: 22px; padding: 14px 16px; margin-top: 10px; box-shadow: var(--shadow-card); }
+.icon { width: 42px; height: 42px; flex: 0 0 auto; border-radius: 50%; display: grid; place-items: center; font-size: 20px; background: #e6f4fb; }
+.ticket b { display: block; font-weight: 600; }
+.detail { font-size: 13px; color: var(--muted); }

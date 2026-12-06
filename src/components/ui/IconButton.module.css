@@ -1,0 +1,8 @@
+.icon {
+  width: var(--tap); height: var(--tap); flex: 0 0 auto;
+  border-radius: 50%; display: grid; place-items: center;
+  background: var(--sand-50); border: 1px solid var(--sand-300);
+  font-size: 20px; line-height: 1;
+}
+.icon:active { transform: scale(0.94); }
+.danger { color: var(--danger); border-color: #f0d4d4; font-size: 15px; }

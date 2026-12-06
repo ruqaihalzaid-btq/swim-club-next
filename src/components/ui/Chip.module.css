@@ -1,0 +1,13 @@
+.chip {
+  flex: 0 0 auto;
+  border: 1px solid var(--sand-300);
+  background: var(--sand-50);
+  color: var(--ink);
+  font-weight: 600;
+  transition: transform 0.08s, background 0.12s;
+}
+.chip:active:not(:disabled) { transform: scale(0.95); }
+.pill { border-radius: var(--radius-pill); padding: 10px 16px; min-height: var(--tap); }
+.circle { width: 46px; height: 46px; border-radius: 50%; font-size: var(--text-md); }
+.selected { background: var(--ink); border-color: var(--ink); color: #fff; }
+.chip:disabled { background: #f1e8d6; border-color: #f1e8d6; color: #a99d86; }

@@ -1,0 +1,16 @@
+.hero { position: relative; overflow: hidden; height: 330px; border-radius: var(--radius-xl); color: #fff; background: var(--sea-800); }
+.art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5, 30, 55, 0) 28%, rgba(5, 35, 65, 0.55) 55%, rgba(5, 30, 55, 0.8) 100%); }
+.facts { position: absolute; inset-inline-end: 14px; top: 14px; list-style: none; text-align: end; font-size: 11px; line-height: 1.75; text-shadow: 0 1px 6px rgba(0, 40, 80, 0.55); }
+.title { position: absolute; inset-inline: 18px; bottom: 76px; display: grid; font-size: var(--text-hero); line-height: 1; letter-spacing: -1.5px; font-weight: 600; text-shadow: 0 2px 14px rgba(0, 20, 40, 0.35); }
+[dir="rtl"] .title { font-size: 34px; line-height: 1.25; }
+.glass {
+  position: absolute; inset-inline: 12px; bottom: 12px; display: flex; align-items: center; gap: 12px; padding: 10px 12px;
+  border-radius: var(--radius-md); background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+}
+.glass b { font-size: 26px; font-weight: 500; }
+.glass span { font-size: var(--text-xs); line-height: 1.3; }
+.go { margin-inline-start: auto; background: #fff; color: var(--ink); border: none; border-radius: var(--radius-pill); font-weight: 600; font-size: 13px; padding: 10px 14px; min-height: 40px; white-space: nowrap; }
+.ripple { animation: shimmer 6s ease-in-out infinite alternate; }
+@keyframes shimmer { to { transform: translateX(-14px); } }

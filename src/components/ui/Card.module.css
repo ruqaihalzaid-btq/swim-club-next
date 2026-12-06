@@ -1,0 +1,14 @@
+.card {
+  display: block;
+  width: 100%;
+  text-align: start;
+  background: var(--sand-50);
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-lg);
+  padding: 14px;
+  box-shadow: var(--shadow-card);
+}
+.interactive { transition: transform 0.12s, border-color 0.12s; }
+.interactive:active:not(:disabled) { transform: scale(0.985); }
+.selected { border-color: var(--ink); }
+.disabled { opacity: 0.5; }

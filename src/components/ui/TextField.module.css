@@ -1,0 +1,13 @@
+.field { display: grid; gap: 6px; }
+.label { font-size: var(--text-sm); font-weight: 600; }
+.input {
+  width: 100%;
+  font-size: 16px; /* 16px stops iOS from zooming in */
+  padding: 13px 16px;
+  min-height: var(--tap);
+  border: 1px solid var(--sand-300);
+  border-radius: var(--radius-pill);
+  background: #fffaf1;
+  unicode-bidi: plaintext;
+}
+.input:focus { border-color: var(--ink); background: #fff; }

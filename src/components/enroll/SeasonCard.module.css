@@ -1,0 +1,11 @@
+.card { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+.thumb {
+  position: relative; flex: 0 0 auto; width: 74px; height: 74px; border-radius: var(--radius-md); overflow: hidden;
+  background: repeating-linear-gradient(100deg, rgba(255, 255, 255, 0) 0 15px, rgba(255, 255, 255, 0.6) 15px 17px), var(--gradient-water);
+}
+.thumb i { position: absolute; inset-inline-start: 6px; bottom: 6px; font-style: normal; font-size: 10px; font-weight: 600; background: rgba(255, 255, 255, 0.85); border-radius: var(--radius-pill); padding: 2px 7px; }
+.info { display: grid; justify-items: start; gap: 2px; }
+.name { font-weight: 600; font-size: 17px; letter-spacing: -0.3px; }
+.meta { color: var(--muted); font-size: 13px; margin-bottom: 4px; }
+.price { margin-inline-start: auto; text-align: end; font-weight: 600; font-size: var(--text-lg); white-space: nowrap; }
+.price small { display: block; font-size: 11px; color: var(--muted); font-weight: 400; }
